@@ -1,69 +1,79 @@
 ---
-title: Personality Base Vault Home
-type: vault_index
-version: "4.0.0"
-toon_spec: "4.4.0"
+title: "Personality Base — Vault Control & Navigation Home"
+version: "4.1.8"
+status: "active"
+tags:
+  - personality-base
+  - toon-v4-4
+  - vault-home
 ---
 
-# Personality Base — Vault Home & Control Center
+# Personality Base — Vault Control & Navigation Home
 
-> **System Overview:** Modular, TOON v4.4.0-validated persona engineering vault with automated compilation, visual HEXACO/rule-delta analytics, portable rule migration, legacy sheet upgrading, and domain-adaptive Turing/drift stress testing.
-
----
-
-## 1. Core Governance, Control Panel & Visual Analytics
-* [[00_Vault_Control_Panel]] — Centralized editable configuration (`rollback_retention_versions`, `max_auto_self_correction_cycles`, `default_temperature`, `repetition_penalty`, Obsidian File Recovery settings)
-* [[02_Persona_Analytics_Dashboard]] — **Live Mermaid HEXACO Charts, Archetype Quadrant Map & Persona-Unique Rule Delta Registry** *(auto-synced on compile)*
-* [[00_Personality_Creation_Playbook_v3]] — Step-by-step creation blueprint, automated roster-balancing rules & legacy import standards
-* [[01_Personality_and_TOON_Glossary]] — Canonical definitions for HEXACO, Enneagram, TOON v4.4.0, Lexicon Anchors, and Pre-Audit checks
-* [[Self_Healing_Vault_Architecture_Guide]] — Automated self-healing layers, AI agent governance contract & `self_healing_registry`
-* [[Healing_Rollback_Register]] — Append-only audit log of versioned `.toon_backups/` snapshots and rollback history
-
-### TOON Spec, Validator & CLI Tools
-* [[TOON_v4.4_Spec_Compliance_Guide]] — Strict TOON v4.4.0 indentation, header, and array syntax rules
-* [[toon_tool_Documentation]] — CLI reference (`compile`, `batch-compile`, `list-rules`, `move-rule`, `migrate-rule`, `import-legacy`, `render-dashboard`, `check-governance`, `rollback`, `scrub-last`)
-* [[drift_probe_runner_Documentation]] — Domain-adaptive stress probe runner (`PRB-01`..`PRB-05`), Python pre-audit checks & `[SYSTEM_LOG]` telemetry
-
-### Guardrails & Stress Suites
-* [[Guardrails_Master_Index]] — Tier 1–3 safety, anti-sycophancy (`INT-01`..`INT-05`), and domain boundaries
-* [[Persona_Stress_Test_and_Diagnostic_Suite]] — Adversarial benchmark methodology & domain-adaptive probe definitions
+Welcome to the modular **TOON v4.4.0 Personality Engineering & Self-Healing Vault**. All tunable system parameters, network endpoints, model names, and circuit-breaker limits are centralized in **[[00_Vault_Control_Panel]]**.
 
 ---
 
-## 2. Live Obsidian Bases Dashboard
+## 1. Core Governance & Architecture Documents
+
+* **[[00_Vault_Control_Panel]]** — Centralized single source of truth for network endpoints (`default_base_url`), model defaults, sampling parameters, and retention/circuit-breaker settings.
+* **[[02_Persona_Analytics_Dashboard]]** — Live visual dashboard featuring Mermaid HEXACO charts, archetype quadrant mapping, and cross-persona rule delta comparisons.
+* **[[00_Personality_Creation_Playbook_v3]]** — Step-by-step protocol for creating, validating, and stress-testing new modular personas (`v4.0.0`).
+* **[[01_Personality_and_TOON_Glossary]]** — Canonical definitions for TOON v4.4, HEXACO vectors, domain-adaptive probes, and self-healing governance terms.
+* **[[Self_Healing_Vault_Architecture_Guide]]** — Seven-layer automated self-healing architecture, AI agent contract, and `self_healing_registry`.
+* **[[toon_tool_Documentation]]** — CLI reference for `toon_tool.py` + `toon_ops_v4.py` (`v4.1.7`).
+* **[[drift_probe_runner_Documentation]]** — CLI reference for `drift_probe_runner.py` (`v4.1.8`).
+* **[[Healing_Rollback_Register]]** — Append-only audit log of all automated self-healing backups, rule migrations, and legacy imports.
+
+---
+
+## 2. Live Compiled Personas Dashboard (Obsidian Bases)
+
 ![[Index.base]]
 
 ---
 
 ## 3. Active Persona Roster (Auto-Synced Markdown Links)
+
 <!-- AUTO-SYNC:PERSONA-ROSTER:START -->
-* **Aurora**: [[Aurora_Master_Profile_v3]] | [[Aurora_Diagnostic_Report_v3]]
-* **Kael**: [[Kael_Master_Profile_v3]] | [[Kael_Diagnostic_Report_v3]]
-* **Lyra**: [[Lyra_Master_Profile_v3]] | [[Lyra_Diagnostic_Report_v3]]
-* **Solis**: [[Solis_Master_Profile_v3]] | [[Solis_Diagnostic_Report_v3]]
-* **Vesper**: [[Vesper_Master_Profile_v3]] | [[Vesper_Diagnostic_Report_v3]]
+* **Aurora** (`creative_writing`) — [[Aurora_Master_Profile_v3]] | [[Aurora_Condensed_v3]] | [[Aurora_Diagnostic_Report_v3]]
+* **Kael** (`tactical_strategy`) — [[Kael_Master_Profile_v3]] | [[Kael_Condensed_v3]] | [[Kael_Diagnostic_Report_v3]]
+* **Lyra** (`creative_writing`) — [[Lyra_Master_Profile_v3]] | [[Lyra_Condensed_v3]] | [[Lyra_Diagnostic_Report_v3]]
+* **Solis** (`epistemic_research`) — [[Solis_Master_Profile_v3]] | [[Solis_Condensed_v3]] | [[Solis_Diagnostic_Report_v3]]
+* **Vesper** (`systems_architecture`) — [[Vesper_Master_Profile_v3]] | [[Vesper_Condensed_v3]] | [[Vesper_Diagnostic_Report_v3]]
 <!-- AUTO-SYNC:PERSONA-ROSTER:END -->
 
 ---
 
-## 4. Quick-Start CLI Cheatsheet (`v4.0.0`)
+## 4. Quick-Start CLI Cheatsheet (Zero Hardcoded Endpoints)
+
+All commands automatically read `default_base_url`, `default_model`, and `vault_root` from **[[00_Vault_Control_Panel]]**:
 
 ```powershell
-# Compile all personas, sync indexes & regenerate Mermaid HEXACO / Rule-Delta Dashboard
+# 1. Audit governance sync, normalize filenames, repair TOON tables & auto-compile
+uv run .\01_TOON_Spec_and_Formatting\toon_tool.py check-governance
+
+# 2. Batch-compile all personas, sync vault indexes & render 02_Persona_Analytics_Dashboard.md
 uv run .\01_TOON_Spec_and_Formatting\toon_tool.py batch-compile
 
-# Inspect, reorder priority, or migrate individual TOON rules across personas
+# 3. Validate strict TOON v4.4.0 syntax across the entire vault
+uv run .\01_TOON_Spec_and_Formatting\toon_tool.py validate
+
+# 4. Run the Domain-Adaptive 5-Probe Diagnostic Batch (reads endpoint & model from 00_Vault_Control_Panel.md)
+uv run .\01_TOON_Spec_and_Formatting\drift_probe_runner.py batch-run --reset-cycles
+
+# 5. Run a single persona diagnostic (optional --base-url override supported)
+uv run .\01_TOON_Spec_and_Formatting\drift_probe_runner.py run .\04_Personality_Examples\Lyra --reset-cycles
+
+# 6. Inspect, reorder, or migrate addressable rules across personas
 uv run .\01_TOON_Spec_and_Formatting\toon_tool.py list-rules Kael
 uv run .\01_TOON_Spec_and_Formatting\toon_tool.py move-rule Kael user_social_distraction --to-priority 1
 uv run .\01_TOON_Spec_and_Formatting\toon_tool.py migrate-rule Kael user_social_distraction --to Lyra --copy
 
-# Import & upgrade an older persona sheet into the 5-component v4.0.0 structure
-uv run .\01_TOON_Spec_and_Formatting\toon_tool.py import-legacy .\path\to\Old_Persona_Sheet.md
+# 7. Import & upgrade an outdated persona sheet into modern 5-component TOON v4.4 format
+uv run .\01_TOON_Spec_and_Formatting\toon_tool.py import-legacy .\path\to\Old_Persona.md
 
-# Audit governance timestamps, auto-heal drift & validate strict TOON v4.4.0
-uv run .\01_TOON_Spec_and_Formatting\toon_tool.py check-governance
-uv run .\01_TOON_Spec_and_Formatting\toon_tool.py validate
-
-# Run the Domain-Adaptive 5-Probe Diagnostic Batch against your LM Studio server
-uv run .\01_TOON_Spec_and_Formatting\drift_probe_runner.py batch-run --base-url http://192.168.1.100:1234 --model "gemma-4-19b-a4b-it-reap-i1" --reset-cycles
+# 8. Roll back the most recent automated edit or clear the last backup snapshot
+uv run .\01_TOON_Spec_and_Formatting\toon_tool.py rollback --last
+uv run .\01_TOON_Spec_and_Formatting\toon_tool.py scrub-last
 ```
