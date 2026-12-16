@@ -20,7 +20,7 @@ vault_control_panel:
     recommended_obsidian_snapshot_interval_minutes: 1
     recommended_obsidian_history_days: 30
   probe_runner_defaults:
-    default_base_url: "http://192.168.1.100:1234/v1"
+    default_base_url: "http://12.168.1.10:1234/v1"
     default_temperature: 0.35
     repetition_penalty: 1.03
     default_max_tokens: 2048
