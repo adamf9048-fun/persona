@@ -92,7 +92,6 @@ Personality_Base/
 ├── 00_Vault_Control_Panel.md             # Centralized endpoints, model defaults & governance rules
 ├── 02_Persona_Analytics_Dashboard.md     # Native Mermaid HEXACO charts & rule-delta matrix
 ├── 03_Single_Persona_Workbench.md        # Guided 6-stage single-persona focus & template workbench
-├── 04_Personality_Examples/              # 5 benchmark personas (Aurora, Kael, Lyra, Solis, Vesper)
 ├── 05_Personality_Directory/             # Scalable group directory, phonebook & asset manifests
 │   ├── 00_Master_Persona_Directory.md
 │   ├── 01_Group_Index_and_Roster.md
