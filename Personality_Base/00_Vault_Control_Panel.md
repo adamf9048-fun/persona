@@ -27,7 +27,7 @@ All CLI tools (`drift_probe_runner.py`, `persona_generator.py`) read `default_ba
 
 ```yaml
 network_endpoints:
-  default_base_url: "http://100.73.178.16:1234/v1"
+  default_base_url: "http://12.0.0.1:1234/v1"
   default_model: "gemma-4-19b-a4b-it-reap-i1"
   default_auditor_model: "gemma-4-19b-a4b-it-reap-i1"
   request_timeout_sec: 120
