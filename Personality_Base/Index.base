@@ -1,0 +1,102 @@
+filters:
+  and:
+    - file.ext == "md"
+properties:
+  note.persona:
+    displayName: Persona
+  note.domain:
+    displayName: Domain
+  note.groups:
+    displayName: Groups
+  note.lexicon_anchors:
+    displayName: Lexicon Anchors
+  note.version:
+    displayName: Version
+  note.status:
+    displayName: Status
+  file.mtime:
+    displayName: Last Modified
+  file.folder:
+    displayName: Folder
+views:
+  - type: table
+    name: Compiled Personas & Directory Builds
+    filters:
+      and:
+        - file.name.endsWith("_Master_Profile_v3") || file.name.contains("_Master_Profile_v3__")
+        - '!file.path.contains(".toon_backups")'
+    order:
+      - file.name
+      - persona
+      - domain
+      - groups
+      - lexicon_anchors
+      - version
+      - file.folder
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Diagnostic & Drift Audit Reports
+    filters:
+      and:
+        - file.name.endsWith("_Diagnostic_Report_v3")
+        - '!file.path.contains(".toon_backups")'
+    order:
+      - file.name
+      - persona
+      - domain
+      - status
+      - file.mtime
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: table
+    name: Component Modules (01-05)
+    filters:
+      and:
+        - file.path.contains("/components/")
+        - '!file.path.contains(".toon_backups")'
+    order:
+      - file.name
+      - persona
+      - domain
+      - groups
+      - file.folder
+    sort:
+      - property: file.folder
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Vault Architecture & Governance Docs
+    filters:
+      and:
+        - '!file.path.contains(".toon_backups")'
+        - '!file.path.contains("/components/")'
+        - '!file.name.endsWith("_Master_Profile_v3")'
+        - '!file.name.contains("_Master_Profile_v3__")'
+        - '!file.name.endsWith("_Diagnostic_Report_v3")'
+    order:
+      - file.name
+      - version
+      - file.mtime
+      - file.folder
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Self-Healing Backup Snapshots (.toon_backups)
+    filters:
+      and:
+        - file.path.contains(".toon_backups")
+    order:
+      - file.name
+      - persona
+      - version
+      - file.mtime
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
